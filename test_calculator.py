@@ -3,23 +3,30 @@ from calculator import *
 
 class TestCalculator(unittest.TestCase):
     ######### Partner 2
-    # def test_add(self): # 3 assertions
-    #     fill in code
+    def test_add(self): # 3 assertions
+        self.assertEqual(add(3,2),5)
+        self.assertEqual(add(-23,20),-3)
+        self.assertEqual(add(-20,-20),-40)
 
-    # def test_subtract(self): # 3 assertions
-    #     fill in code
-    # ##########################
+    def test_subtract(self): # 3 assertions
+        self.assertEqual(subtract(10,9),1)
+        self.assertEqual(subtract(3,5),-2)
+        self.assertEqual(subtract(1,-4),5)
 
     ######## Partner 1
-    # def test_multiply(self): # 3 assertions
-    #     fill in code
+    def test_multiply(self): # 3 assertions
+        self.assertEqual(mul(5,1),5)
+        self.assertEqual(mul(-5,1),-5)
+        self.assertEqual(mul(-5,-1),5)
 
-    # def test_divide(self): # 3 assertions
-    #     fill in code
+    def test_divide(self): # 3 assertions
+        self.assertEqual(div(5,1),5)
+        self.assertEqual(div(-5,1),-5)
+        self.assertEqual(div(-5,-1),5)
     # ##########################
 
     ######## Partner 2
-    # def test_divide_by_zero(self): # 1 assertion
+    def test_divide_by_zero(self): # 1 assertion
     #     # call division function inside, example:
     #     # with self.assertRaises(<INSERT_ERROR_TYPE>):
     #     #     div(0, 5)
