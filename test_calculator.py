@@ -33,13 +33,13 @@ class TestCalculator(unittest.TestCase):
     #     fill in code
 
     def test_logarithm(self): # 3 assertions
-        self.assertEqual(logarithm(10,0),0)
-        self.assertEqual(logarithm(-11,0),0)
-        self.assertEqual(logarithm(-10,0),0)
+        self.assertEqual(logarithm(1, 10), 0)
+        self.assertEqual(logarithm(10, 10), 1)
+        self.assertEqual(logarithm(100, 10), 2)
 
     def test_log_invalid_base(self): # 1 assertion
         with self.assertRaises(ValueError):
-            logarithm(0, 5)
+            logarithm(10, 0)
     # ##########################
     
     ######## Partner 1
@@ -49,7 +49,7 @@ class TestCalculator(unittest.TestCase):
 
     def test_hypotenuse(self): # 3 assertions
         self.assertEqual(hypotenuse(5,5),square_root(50))
-        self.assertEqual(hypotenuse(1,1),square_root(1))
+        self.assertEqual(hypotenuse(1,1),square_root(2))
         self.assertEqual(hypotenuse(0,0),square_root(0))
     def test_sqrt(self): # 3 assertions
         # Test for invalid argument, example:
